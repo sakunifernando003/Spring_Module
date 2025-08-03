@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/01_Spring_Core/pom.xml" />
+        <option value="$PROJECT_DIR$/02_Spring-Bean-Life_Cycle/pom.xml" />
+        <option value="$PROJECT_DIR$/03_Dependency_Injection_Spring/pom.xml" />
+        <option value="$PROJECT_DIR$/04_FullModeVsLightMode/pom.xml" />
+        <option value="$PROJECT_DIR$/05_Configuration/pom.xml" />
+        <option value="$PROJECT_DIR$/08_SpringWeb_MVC/pom.xml" />
+        <option value="$PROJECT_DIR$/09_REST_Controller/pom.xml" />
+        <option value="$PROJECT_DIR$/11_Back_End/pom.xml" />
+        <option value="$PROJECT_DIR$/13_Spring_Security_Back-end/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" project-jdk-name="24" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
